@@ -94,7 +94,7 @@ begin
 
         if BP(BP'high-BPC+1)='1' AND BP(BP'high-BPC)='0' then
             BPo <= ('1', others => '0');
-        elsif BP(LP'high-BPC+1)='0' AND BP(BP'high-BPC)='1' then
+        elsif BP(BP'high-BPC+1)='0' AND BP(BP'high-BPC)='1' then
             BPo <= ('0', others => '1');
         else
             BPo <= BP(BP'high-BPC downto BP'high-BPo'high-BPC);
